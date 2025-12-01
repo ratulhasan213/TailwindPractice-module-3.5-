@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <script src="https://cdn.tailwindcss.com</script> -->
+</head>
+<body class="w-full bg-gray-100 ">
+
+    <header class="w-[80%]   mx-auto flex justify-between items-center mb-8 bg-white-100">
+
+            <div class="headerleft ">
+                
+                <p class="font-semibold text-[1rem] sm:text-[1.2rem] md:text-[1.5rem]">Dashboard</p>
+
+            </div>
+
+            <div class="headerright flex justify-around gap-3 items-center">
+                    
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-7 sm:size-9 md:size-12 lg:size-12  p-1 sm:p-2 md:p-3 hover:bg-gray-300 rounded-full">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0M3.124 7.5A8.969 8.969 0 0 1 5.292 3m13.416 0a8.969 8.969 0 0 1 2.168 4.5"/>
+                            </svg>
+
+
+                   
+                            <p class="font-semibold text-white bg-blue-500 rounded-full flex items-center justify-center 
+                                text-[1rem] sm:text-[1.2rem] md:text-[1.4rem] w-7 h-7 sm:w-8 sm:h-8 md:w-9 md:h-9">
+                                 B
+                            </p>    
+                    
+            </div>
+
+    </header>
+
+    <main class="w-[80%]  mx-auto">
+
+        <!-- statSection -->
+        <div class="statsection grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[1.2rem]"> <!--  apply grid here grid -->
+            
+            <!-- Box-1 -->
+            <div class="box flex-col bg-white shadow-xl p-[1rem]">
+                <div class="upperbox">
+                     <p class="text-gray-500 font-semibold text-lg">Total Task</p>
+                </div>
+
+                <div class="lowerbox flex justify-between items-center">
+                    <div class="lowerleft">
+                       <p class="text-gray-600 text-3xl font-semibold ">3</p>
+                       <p>111 last month</p>
+                    </div>
+                    <div class="loweright bg-gray-300 rounded-full p-2 ">
+                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="size-6 text-blue-600">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0 0 13.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 0 1-.75.75H9a.75.75 0 0 1-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 0 1-2.25 2.25H6.75A2.25 2.25 0 0 1 4.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 0 1 1.927-.184" />
+                            </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box-1 END -->
+
+            <!-- Box-2 -->
+            <div class="box flex-col bg-white shadow-xl p-[1rem]">
+                <div class="upperbox">
+                     <p class="text-gray-500 font-semibold text-lg">Completed Task</p>
+                </div>
+
+                <div class="lowerbox flex justify-between items-center">
+                    <div class="lowerleft">
+                       <p class="text-gray-600 text-3xl font-semibold ">3</p>
+                       <p>111 last month</p>
+                    </div>
+                    <div class="loweright bg-gray-300 rounded-full p-2 ">
+                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="size-6 text-green-600">
+                               <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+                            </svg>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box-2 End -->
+
+
+
+                <!-- Box-3 -->
+            <div class="box flex-col bg-white shadow-xl p-[1rem]">
+                <div class="upperbox">
+                     <p class="text-gray-500 font-semibold text-lg">Task in Progress</p>
+                </div>
+
+                <div class="lowerbox flex justify-between items-center">
+                    <div class="lowerleft">
+                       <p class="text-gray-600 text-3xl font-semibold ">3</p>
+                       <p>111 last month</p>
+                    </div>
+                    <div class="loweright bg-gray-300 rounded-full p-2 ">
+                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="size-6 text-yellow-600">
+                               <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                            </svg>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box-3 End -->
+
+
+
+                <!-- Box-4 -->
+            <div class="box flex-col bg-white shadow-xl p-[1rem]">
+                <div class="upperbox">
+                     <p class="text-gray-500 font-semibold text-lg">ToDo Task</p>
+                </div>
+
+                <div class="lowerbox flex justify-between items-center">
+                    <div class="lowerleft">
+                       <p class="text-gray-600 text-3xl font-semibold ">3</p>
+                       <p>111 last month</p>
+                    </div>
+                    <div class="loweright bg-gray-300 rounded-full p-2 ">
+                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="size-6 text-violet-600">
+                               <path stroke-linecap="round" stroke-linejoin="round" d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m8.9-4.414c.376.023.75.05 1.124.08 1.131.094 1.976 1.057 1.976 2.192V16.5A2.25 2.25 0 0 1 18 18.75h-2.25m-7.5-10.5H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V18.75m-7.5-10.5h6.375c.621 0 1.125.504 1.125 1.125v9.375m-8.25-3 1.5 1.5 3-3.75" />
+                            </svg>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box-4 End -->
+
+        </div>
+
+
+
+        <!-- Task Section -->
+
+        <!-- sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 -->
+
+        <div class="tasksection bg-white  flex flex-col gap-[1.5rem] mt-8"> 
+
+         <div class="upperbox grid grid-cols-4 ">
+            <span class="text-gray-500 font-semibold text-[0.8rem] md:text-[1rem]">Task Title</span>
+            <span class="text-gray-500 font-semibold text-[0.8rem] ms-[0.5rem] md:text-[1rem]">Priority</span>
+            <span class="text-gray-500 font-semibold text-[0.8rem]  ms-[0.5rem] md:text-[1rem]">Team</span>
+            <span class="text-gray-500 font-semibold text-[0.7rem] md:text-[1rem]">Credited At</span>
+         </div>
+
+         <!-- Low Start -->
+
+         <div class="lowerbox"> <!-- grid apply here -->
+                <div class="grid grid-cols-4 ">
+                    
+                    <div class="flex justify-start  ">
+                        <div class="bg-blue-500 rounded-full w-[0.5rem] h-[0.5rem] mt-[0.5rem]  md:mt-[0.8rem]">
+
+                        </div>
+                        <span class="text-[0.7rem] ms-[0.2rem mt-[0.3rem] md:text-[1rem]">Test Low Task</span>
+                    </div>
+                       
+                 
+                    <div class="bg-gray-200 rounded-full h-8 w-10  md:h-10 md:w-14 flex justify-center items-center ms-[0.5rem]">
+                        <span class="text-blue-500 text-[0.8rem] md:text-[1rem]">Low</span>
+                    </div>
+                    <div class="flex  -space-x-2">
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full border-white border-[1px]">
+                                <span>CA</span>
+                            </div>
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full  border-white border-[1px]">
+                                <Span>JS</Span>
+                            </div>
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full border-white border-[1px]">
+                                <span>B</span>
+                            </div>
+                    </div>
+                    <div>
+                        <span class="text-[0.6rem] md:text-[1rem]" >9 months ago</span>
+                    </div>
+               </div>
+
+
+           </div>
+
+           <!-- Low end -->
+
+
+
+
+         <!-- Normal Start -->
+
+         <div class="lowerbox"> <!-- grid apply here -->
+                <div class="grid grid-cols-4">
+                    
+                    <div class="flex justify-start  ">
+                        <div class="bg-green-500 rounded-full w-[0.5rem] h-[0.5rem] mt-[0.5rem]  md:mt-[0.8rem]">
+
+                        </div>
+                        <span class="text-[0.7rem] ms-[0.2rem mt-[0.3rem] md:text-[1rem]">Test Task</span>
+                    </div>
+                       
+                 
+                    <div class="bg-gray-200 rounded-full h-8 w-10  md:h-10 md:w-14 flex justify-center items-center ms-[0.5rem]">
+                        <span class="text-green-500 text-[0.8rem] md:text-[1rem]">Normal</span>
+                    </div>
+                    <div class="flex  -space-x-2">
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full border-white border-[1px]">
+                                <span>CA</span>
+                            </div>
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full  border-white border-[1px]">
+                                <Span>JS</Span>
+                            </div>
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full border-white border-[1px]">
+                                <span>B</span>
+                            </div>
+                    </div>
+                    <div >
+                        <span class="text-[0.6rem] md:text-[1rem]">9 months ago</span>
+                    </div>
+               </div>
+
+
+           </div>
+
+           <!-- Normal end -->
+
+
+
+
+           <!-- High Start -->
+
+         <div class="lowerbox"> <!-- grid apply here -->
+                <div class="grid grid-cols-4">
+                    
+                    <div class="flex justify-start ">
+                        <div class="bg-red-500 rounded-full w-[0.5rem] h-[0.5rem] mt-[0.5rem]  md:mt-[0.8rem]">
+
+                        </div>
+                        <span class="text-[0.7rem] ms-[0.2rem mt-[0.3rem] md:text-[1rem]">Test Task</span>
+                    </div>
+                       
+                 
+                    <div class="bg-gray-200 rounded-full h-8 w-10  md:h-10 md:w-14 flex justify-center items-center ms-[0.5rem]">
+                        <span class="text-red-500 text-[0.8rem] md:text-[1rem]">High</span>
+                    </div>
+                    <div class="flex  -space-x-2">
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full border-white border-[1px]">
+                                <span>CA</span>
+                            </div>
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full  border-white border-[1px]">
+                                <Span>JS</Span>
+                            </div>
+                            <div class=" flex justify-center items-center bg-blue-500 h-6 w-6 md:h-8 md:w-8 rounded-full border-white border-[1px]">
+                                <span>B</span>
+                            </div>
+                    </div>
+                    <div>
+                        <span class="text-[0.6rem] md:text-[1rem]">9 months ago</span>
+                    </div>
+               </div>
+
+
+           </div>
+
+           <!-- high end -->
+
+
+       
+
+
+
+
+    </main>
+
+
+</body>
+</html>
+
+
+
+<!-- 
+
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" 
+     viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+     class="size-7 sm:size-8 md:size-9 lg:size-10 p-2 hover:bg-gray-300 rounded-full">
+</svg>
+
+
+-->
+
